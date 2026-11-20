@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+
+# Local reports and scan outputs
+reports/
+scan-results/
+
+# Local configuration
+.vscode/
